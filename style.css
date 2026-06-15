@@ -1,0 +1,48 @@
+body {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+h2 {
+    font-size: 44px;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+hr {
+    width: 500px;
+}
+
+button {
+    font-size: 26px;
+    padding: 5px 14px;
+}
+
+#results {
+    display: none;
+    background-color: #eeeeee;
+    border: 2px solid black;
+    width: 400px;
+    margin: 20px auto 10px auto;
+    padding: 25px 35px;
+    text-align: left;
+    font-weight: bold;
+}
+
+#score {
+    display: none;
+    width: 400px;
+    margin: 0 auto 20px auto;
+}
+
+#againArea {
+    margin: 10px;
+}
+
+#bottomLine, #lastLine {
+    display: none;
+}
